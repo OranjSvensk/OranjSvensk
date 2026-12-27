@@ -21,7 +21,7 @@ Areas I explore and work on:
 
 - **Proficient:** Go, Python, Luau
 - **Learning:** Rust, TypeScript, JavaScript, C++
-- **Editor:** [VSCodium](https://vscodium.com/) (telemetry-free VS Code build)
+- **Editor:** [VSCodium](https://vscodium.com/)
 - **OS:** Windows 11 (26H2)
 
 #### Hardware
