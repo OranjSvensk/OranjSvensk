@@ -1,6 +1,9 @@
-### Game Dev
+### About Me
 
-I run **OranjWorks**, an independent game development operation focused on building games, tooling, and supporting workflows.
+- **Age:** 28 · **Pronouns:** He/him
+- **Born in:** Voorburg, Netherlands
+- **What I do:** Independent game development, tooling, and hands-on AI experimentation
+- **Off the keyboard:** Basketball, soccer, comics *(currently reading **Invincible**)*, and video games *(currently playing **GTA VI**)*
 
 ### Machine Learning & AI
 
